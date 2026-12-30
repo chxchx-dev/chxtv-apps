@@ -2,7 +2,7 @@
 
 Catálogo de aplicaciones web de [ChxTV-OS](https://github.com/chxchx-dev/ChxTV-OS).
 
-Cada app es una carpeta en `apps/<id>/` con `app.ini` y, opcionalmente, `style.css` y `script.js`.
+Cada app es una carpeta en `apps/<id>/` con `app.ini` y, opcionalmente, `style.css`, `script.js` e `icon.png` (256×256, el mosaico de Inicio).
 `catalog.json` lista cada archivo con su tamaño y SHA-256, y `catalog.json.sig` es su firma Ed25519.
 La TV rechaza cualquier cambio que no esté firmado con la clave privada, que **no** está en este repositorio.
 

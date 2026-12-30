@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "serial": 1,
+  "serial": 3,
   "apps": [
     {
       "id": "internet-archive",
-      "version": 1,
+      "version": 2,
       "name": "Internet Archive",
       "description": "Películas y videos de dominio público y licencias libres.",
       "domains": [
@@ -14,18 +14,23 @@
         {
           "name": "app.ini",
           "size": 220,
-          "sha256": "336809ebc2204c382410d6462362dbb2f52cb75a6baec70bb97b1c2b4d659c8a"
+          "sha256": "148ca1500bf1a9c1cf0d251562a8ac79c2021f4c81f8a35730f7171e7d297eb5"
         },
         {
           "name": "style.css",
           "size": 143,
           "sha256": "c17f789567a5b1a5a08c06513e78329556c1c9ba48a323edf84e16770da084a7"
+        },
+        {
+          "name": "icon.png",
+          "size": 11586,
+          "sha256": "41b5435a1a683876f8233c933ac9b95e58578427b9fee67222becd6091352b8a"
         }
       ]
     },
     {
       "id": "wikipedia",
-      "version": 1,
+      "version": 2,
       "name": "Wikipedia",
       "description": "La enciclopedia libre, con texto grande para la TV.",
       "domains": [
@@ -36,12 +41,48 @@
         {
           "name": "app.ini",
           "size": 202,
-          "sha256": "97032fa2cdc7e04a88ea45c13283b63ae1bd8c8668f3d1e5371e0b91ea6641c3"
+          "sha256": "0238e02a7f4ef928d1ebfb05bc3cc0a4a45425c1770f0a1bc037ab62d0236634"
         },
         {
           "name": "style.css",
           "size": 127,
           "sha256": "995ad2b403ac6a45cf717ee65b9e6a39b1f4ee5d3abd16b4a6b9e54ca464ed49"
+        },
+        {
+          "name": "icon.png",
+          "size": 6553,
+          "sha256": "85729cd8722c906a409ac930be198e513e24d66e3b9a5cfaabb0c5c848ef3770"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "version": 2,
+      "name": "YouTube",
+      "description": "Videos de YouTube con los anuncios retirados.",
+      "domains": [
+        "youtube.com"
+      ],
+      "files": [
+        {
+          "name": "app.ini",
+          "size": 176,
+          "sha256": "b1bc227ab6494ade99df56f82a1367957810f172185d4fa55b4dc575e69c250f"
+        },
+        {
+          "name": "style.css",
+          "size": 428,
+          "sha256": "29723d52fe3c3729638a447302890734cc7a5eadb59fea216c51d2c3103bf025"
+        },
+        {
+          "name": "script.js",
+          "size": 1419,
+          "sha256": "ccfe023b3f8c4d87c9d622e30d625821e9b840ce3dd2f4d3bf3291f775810af3"
+        },
+        {
+          "name": "icon.png",
+          "size": 7323,
+          "sha256": "a53e6c5d87e0ae3b9bc0c592283e5f432ba4a44800356b03f38cbe2a5e7878a3"
         }
       ]
     }
