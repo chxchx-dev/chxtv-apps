@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "serial": 1,
+  "apps": [
+    {
+      "id": "internet-archive",
+      "version": 1,
+      "name": "Internet Archive",
+      "description": "Películas y videos de dominio público y licencias libres.",
+      "domains": [
+        "archive.org"
+      ],
+      "files": [
+        {
+          "name": "app.ini",
+          "size": 220,
+          "sha256": "336809ebc2204c382410d6462362dbb2f52cb75a6baec70bb97b1c2b4d659c8a"
+        },
+        {
+          "name": "style.css",
+          "size": 143,
+          "sha256": "c17f789567a5b1a5a08c06513e78329556c1c9ba48a323edf84e16770da084a7"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "version": 1,
+      "name": "Wikipedia",
+      "description": "La enciclopedia libre, con texto grande para la TV.",
+      "domains": [
+        "wikipedia.org",
+        "wikimedia.org"
+      ],
+      "files": [
+        {
+          "name": "app.ini",
+          "size": 202,
+          "sha256": "97032fa2cdc7e04a88ea45c13283b63ae1bd8c8668f3d1e5371e0b91ea6641c3"
+        },
+        {
+          "name": "style.css",
+          "size": 127,
+          "sha256": "995ad2b403ac6a45cf717ee65b9e6a39b1f4ee5d3abd16b4a6b9e54ca464ed49"
+        }
+      ]
+    }
+  ]
+}

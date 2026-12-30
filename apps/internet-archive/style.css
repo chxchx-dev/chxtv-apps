@@ -1,0 +1,2 @@
+/* El aviso de donación ocupa media pantalla y no se puede cerrar bien con control. */
+donation-banner, #donato { display: none !important; }

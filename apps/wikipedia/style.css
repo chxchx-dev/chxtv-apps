@@ -1,0 +1,2 @@
+/* Sin avisos de recaudación: con control remoto estorban. */
+#siteNotice, #centralNotice, .frb { display: none !important; }
